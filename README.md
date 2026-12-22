@@ -1,4 +1,9 @@
-[![Sumaiya Islam, Software Engineering at the University of Dhaka, Bangladesh](assets/header.svg)](https://sumayabee.space/)
+<a href="https://sumayabee.space/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-still.png">
+    <img width="100%" src="assets/night-sky.svg" alt="Sumaiya Islam, Software Engineering at the University of Dhaka">
+  </picture>
+</a>
 
 [**Portfolio**](https://sumayabee.space/) · [Research & papers](https://sumayabee.space/#publications) · [LinkedIn](https://www.linkedin.com/in/sumaiya-islam-freelancer/) · [Email](mailto:bsse1446@iit.du.ac.bd)
 
