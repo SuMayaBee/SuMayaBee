@@ -16,14 +16,20 @@ I’m Sumaiya, a final-year software engineering undergraduate at the **Universi
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/panel-extensions/panel-live-server"><img src="assets/panel.jpg" width="100%" alt="Two interactive plots of parametric curves rendered in Panel Live Server"></a>
+<a href="https://github.com/panel-extensions/panel-live-server"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/panel.jpg">
+  <img src="assets/panel.gif" width="100%" alt="Panel Live Server MCP demo showing an interactive Python visualization in VS Code">
+</picture></a>
 <br><br>
 <a href="https://github.com/panel-extensions/panel-live-server"><strong>Panel Live Server</strong></a>
 <p>Run interactive Python visualizations inside an AI conversation. Pan, zoom, and explore the data without leaving the chat.</p>
 <code>Python</code> <code>HoloViz</code> <code>MCP</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SuMayaBee/Crisis-Intelligence-Platform"><img src="assets/crisis.jpg" width="100%" alt="Crisis Intelligence Platform world map with event markers and filters"></a>
+<a href="https://github.com/SuMayaBee/Crisis-Intelligence-Platform"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/crisis.jpg">
+  <img src="assets/crisis.gif" width="100%" alt="Crisis Intelligence Platform cycling through the risk map, regional data and event feed">
+</picture></a>
 <br><br>
 <a href="https://github.com/SuMayaBee/Crisis-Intelligence-Platform"><strong>Crisis Intelligence Platform</strong></a>
 <p>Explore conflicts and disasters on a live map, compare market trends, and ask questions in plain language.</p>
